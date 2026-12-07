@@ -1,17 +1,15 @@
-# Task 1 - Grade Checker
-# takes a score and prints the grade
+# grade checker
+# enter score and it will show the grade
 
 score = int(input("Enter your score: "))
 
 if score >= 90:
-    grade = "A"
+    print("Grade: A")
 elif score >= 80:
-    grade = "B"
+    print("Grade: B")
 elif score >= 70:
-    grade = "C"
+    print("Grade: C")
 elif score >= 60:
-    grade = "D"
+    print("Grade: D")
 else:
-    grade = "F"
-
-print("Your grade is:", grade)
+    print("Grade: F")

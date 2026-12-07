@@ -1,0 +1,3 @@
+Hi, my name is Shreyas.
+I am learning Python and DevOps.
+This line is written using write() function.

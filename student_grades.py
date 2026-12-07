@@ -1,47 +1,38 @@
-# Task 2 - Student Grades
-# dictionary with student name as key and grade as value
+# student grades using dictionary
 
-students = {
-    "Rahul": "B",
-    "Priya": "A",
-    "Kiran": "C"
-}
+grades = {"Rahul": "B", "Priya": "A", "Kiran": "C"}
 
 while True:
-    print("\n--- Student Grades Menu ---")
-    print("1. Add new student")
-    print("2. Update student grade")
-    print("3. Print all grades")
+    print("\n1. Add student")
+    print("2. Update grade")
+    print("3. Show all grades")
     print("4. Exit")
+    ch = input("Enter choice: ")
 
-    choice = input("Enter your choice: ")
-
-    if choice == "1":
-        name = input("Enter student name: ")
-        if name in students:
-            print(name, "already exists. Use option 2 to update.")
+    if ch == "1":
+        name = input("Student name: ")
+        if name in grades:
+            print("Student already there")
         else:
-            grade = input("Enter grade: ")
-            students[name] = grade
-            print(name, "added with grade", grade)
+            g = input("Grade: ")
+            grades[name] = g
+            print("Added")
 
-    elif choice == "2":
-        name = input("Enter student name: ")
-        if name in students:
-            grade = input("Enter new grade: ")
-            students[name] = grade
-            print(name, "grade updated to", grade)
+    elif ch == "2":
+        name = input("Student name: ")
+        if name in grades:
+            g = input("New grade: ")
+            grades[name] = g
+            print("Updated")
         else:
-            print(name, "not found.")
+            print("Student not found")
 
-    elif choice == "3":
-        print("\nAll student grades:")
-        for name in students:
-            print(name, ":", students[name])
+    elif ch == "3":
+        for name in grades:
+            print(name, "-", grades[name])
 
-    elif choice == "4":
-        print("Exiting...")
+    elif ch == "4":
         break
 
     else:
-        print("Invalid choice, try again.")
+        print("Wrong choice")

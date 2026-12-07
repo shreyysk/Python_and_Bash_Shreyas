@@ -1,3 +1,0 @@
-Hello, this is my first file using Python.
-Python makes file handling easy.
-This file was created using open() and write().
